@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sitio en Mantención | Corporación Municipal de Deportes de Ñuñoa</title>
+	<link rel="icon" type="image/png" href="favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#29b76c',
+                        secondary: '#1f6fb2'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary to-secondary px-4">
+
+    <main class="bg-white/95 backdrop-blur rounded-2xl shadow-2xl max-w-xl w-full p-8 sm:p-10 text-center">
+
+        <!-- Logo -->
+        <div class="flex justify-center mb-6">
+            <!-- Reemplaza la ruta del logo -->
+            <img src="logo-cmd-nunoa.png" width="250px">
+        </div>
+
+        <!-- Título -->
+        <h1 class="text-2xl sm:text-3xl font-bold text-primary mb-4">
+            Estamos renovando <br>nuestro sitio web
+        </h1>
+
+        <!-- Texto -->
+        <p class="text-gray-700 text-base sm:text-lg leading-relaxed">
+            Nuestro sitio web se encuentra actualmente en proceso de actualización
+            para ofrecer una mejor experiencia a la comunidad.
+            <br><br>
+            Agradecemos su comprensión y ofrecemos disculpas por los inconvenientes.
+        </p>
+
+        <!-- Divider -->
+        <div class="my-8 h-px bg-gray-200"></div>
+
+        <!-- Footer -->
+        <p class="text-sm text-gray-500">
+            Corporación Municipal de Deportes de Ñuñoa
+        </p>
+
+    </main>
+
+</body>
+</html>
